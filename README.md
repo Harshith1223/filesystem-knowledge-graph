@@ -1,9 +1,9 @@
-# 🌐 Manipal Knowledge Graph
+# 🌐 Filesystem Knowledge Graph
 
 A visual, interactive map of a local filesystem that transforms a standard directory structure into a semantic knowledge graph.
 
 ## 📖 Introduction
-The **Manipal Knowledge Graph** is a tool designed to help developers and researchers visualize the relationships between files, folders, and projects within a large codebase. Instead of navigating a tree structure in a file explorer, this tool represents the filesystem as a network of interconnected nodes, revealing hidden relationships based on naming conventions and project structures.
+The **Filesystem Knowledge Graph** is a tool designed to help developers and researchers visualize the relationships between files, folders, and projects within a large codebase. Instead of navigating a tree structure in a file explorer, this tool represents the filesystem as a network of interconnected nodes, revealing hidden relationships based on naming conventions and project structures.
 
 ## ✨ Core Features
 - **Automated Categorization**: Automatically identifies and colors nodes based on their type (e.g., Python Code, React Component, Project, Folder).
@@ -36,7 +36,7 @@ The frontend uses a lightweight, high-performance stack:
 
 ### Generating the Graph
 1. Ensure you have Python installed.
-2. Open a terminal in the `Knowledge_graph` folder.
+2. Open a terminal in this folder.
 3. Run the generator:
    ```bash
    python generate_graph.py "path/to/folder"
@@ -53,7 +53,7 @@ The frontend uses a lightweight, high-performance stack:
 - **Onboarding**: Quickly understand the architecture of a new, complex project.
 - **Dependency Discovery**: Find files that are conceptually related (via `RELATED_TO` edges) even if they aren't in the same sub-folder.
 - **Audit & Cleanup**: Identify "orphaned" files or overly deep directory nesting that needs refactoring.
-- **Knowledge Mapping**: Visualize how different modules of a large system (like the Manipal project) interconnect.
+- **Knowledge Mapping**: Visualize how different modules of a large system interconnect.
 
 ## 📈 Future Improvements
 - [ ] **Dynamic Filtering**: Add a UI to filter nodes by type (e.g., "Show only Python files").
